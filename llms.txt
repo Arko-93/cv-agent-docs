@@ -1,0 +1,12 @@
+# Ole Olsvig
+
+> Full-stack developer and technical leader. In Greenland, I lead technology at ILUAQUT, run Sikumut and coordinate expeditions with Sedna Explore.
+
+## Pages
+
+- [Profile](https://cv.sikumut.gl/index.md): introduction and selected work.
+- [CV](https://cv.sikumut.gl/cv.md): work history, capabilities, education and languages.
+
+## Optional
+
+- [Printable CV](https://cv.sikumut.gl/ole-olsvig-cv.pdf): two-page PDF.
