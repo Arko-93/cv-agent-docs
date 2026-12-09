@@ -1,66 +1,54 @@
 # Ole Olsvig
 
-Full-stack developer and technical leader · Greenland
+Full-stack developer and CTO · Greenland
 
-I build public-sector software. I lead Arctic field operations.
+At ILUAQUT I write software for Greenland’s public sector.
 
-In Greenland, I lead technology at ILUAQUT, run Sikumut and coordinate expeditions with Sedna Explore.
+I founded Sikumut in North Greenland and work with Sedna Explore to plan expeditions.
 
 ## Work history
 
-### ASA — Project Staff (2017–2020)
+### ASA, Project Staff (2017–2020)
 
 Projekstab
 
-Public-sector project work and digital or organizational development.
+I worked on digital services and on how public offices organised their work.
 
-### [ILUAQUT](https://www.iluaqut.gl/) — Chief Technology Officer (2020–Present)
+### [ILUAQUT](https://www.iluaqut.gl/), Chief Technology Officer (2020–Present)
 
-Technical leadership and full-stack product development for Greenlandic organizations.
+I lead product development for Greenlandic organisations. I design the interfaces and build the APIs behind them.
 
-- Product and technical leadership
-- Public-sector digital systems
-- Full-stack delivery
+### [Sedna Explore](https://www.sedna-explore.com/en/home), Greenland Projects & Operations (2020–Present)
 
-### [Sedna Explore](https://www.sedna-explore.com/en/home) — Greenland Projects & Operations (2020–Present)
+I plan fieldwork with local and international partners. For the CASCADES research cruise, I met hunters and fishers in Uummannaq and Qaanaaq to discuss the ship’s route.
 
-Project management, local partnerships and expedition operations across Greenland.
+### [Sikumut](https://sikumut.gl/), Chief Executive Officer (2025–Present)
 
-- Project planning and coordination
-- Local and international partnerships
-- Expedition and field operations
+I run Sikumut. We work with hunters and boat operators in North and East Greenland to organise fieldwork for researchers and film crews.
 
-### [Sikumut](https://sikumut.gl/) — Chief Executive Officer (2025–Present)
+## Skills
 
-Company leadership, project delivery and field operations across Greenland.
-
-- Project and delivery leadership
-- Field operations oversight
-- Company operations in Greenland
-
-## Capabilities
-
-Production systems for Greenlandic organizations, public administration, and Arctic project delivery.
+I build public websites and the tools editors use to update them.
 
 ### Full-stack
 
-Application architecture · Server and API design · Interface systems
+Application architecture · Server and API design · Interface design
 
 ### Data
 
-Relational data modelling · Content and CMS architecture · Multilingual information systems
+Relational data modelling · Content models for editors · Multilingual databases
 
 ### Public sector
 
-Multilingual platforms · Administrative workflows · Low-bandwidth UX
+Services in several languages · Forms and approvals · Design for slow connections
 
 ### Delivery
 
-Cloud and edge deployment · CI and automated checking · End-to-end testing
+Cloud and edge deployment · Continuous integration · End-to-end testing
 
 ### Operations
 
-Project management · Expedition operations · Local coordination
+Project management · Expedition logistics · Work with local partners
 
 ### Technologies
 
@@ -68,20 +56,20 @@ TypeScript, JavaScript, Python, Go, Java, C#, PHP, SQL, HTML, CSS, REST APIs, Gr
 
 ## Education
 
-- HA / BA — [Ilisimatusarfik — University of Greenland](https://uk.uni.gl/)
+- HA / BA, [Ilisimatusarfik (University of Greenland)](https://uk.uni.gl/)
 
 ## Languages
 
-- Kalaallisut — Native
-- Danish — Fluent
-- English — Professional (Cambridge ESOL Level 2)
+- Kalaallisut: Native
+- Danish: Fluent
+- English: Professional (Cambridge ESOL Level 2)
 
 ## Selected work
 
-- [Nuuk Bus](https://nuuk-bus.pages.dev/) — Live APIs and interfaces
-- [Oqaatsit](https://oqaatsit.sikumut.gl/) — Data and algorithms
-- Ullorsiutit — Auth and user data
+- [Nuuk Bus](https://nuuk-bus.pages.dev/). Live bus map
+- [Oqaatsit](https://oqaatsit.sikumut.gl/). Kalaallisut dictionary
+- Ullorsiutit. Sign-in and user data
 
-[Inline CV](https://cv.sikumut.gl/cv)
+[CV on the website](https://cv.sikumut.gl/cv)
 
 [Download PDF](https://cv.sikumut.gl/ole-olsvig-cv.pdf)
