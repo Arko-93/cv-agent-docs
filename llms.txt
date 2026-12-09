@@ -7,6 +7,11 @@
 - [Profile](https://cv.sikumut.gl/index.md): introduction and selected work.
 - [CV](https://cv.sikumut.gl/cv.md): work history, capabilities, education and languages.
 
+## Plain-text mirrors for hosted agents
+
+- [Profile](https://raw.githubusercontent.com/Arko-93/cv-agent-docs/main/index.md)
+- [CV](https://raw.githubusercontent.com/Arko-93/cv-agent-docs/main/cv.md)
+
 ## Optional
 
 - [Printable CV](https://cv.sikumut.gl/ole-olsvig-cv.pdf): two-page PDF.
