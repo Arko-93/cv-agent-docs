@@ -27,7 +27,7 @@ I started Sikumut here in the north. For a research cruise with Sedna Explore, I
 - [Aallaavik](https://aallaavik.sikumut.gl/). Open the example editor, rename a trip and publish it. The example website shows the new name.
 - Ullorsiutit. Sign-in and user data
 
-Oqaatsit · siku (Dansk): is (-en), havis (-en), is på søer
+Oqaatsit · siku (English: ice, sea ice, ice on lakes; Français: glace, glace de mer, glace sur les lacs)
 
 [Personal website](https://cv.sikumut.gl/)
 
