@@ -24,6 +24,7 @@ I started Sikumut here in the north. For a research cruise with Sedna Explore, I
 
 - [Nuuk Bus](https://nuuk-bus.pages.dev/). I want to check the bus in Kalaallisut. It’s my first language. The map shows where the buses are on my route through Nuuk. It should load on a slow connection, too.
 - [Oqaatsit](https://oqaatsit.sikumut.gl/). Search for siku. The first entry gives the Danish words for ice. Related entries follow.
+- [Aallaavik](https://aallaavik.sikumut.gl/). Open the example editor, rename a trip and publish it. The example website shows the new name.
 - Ullorsiutit. Sign-in and user data
 
 Oqaatsit · siku (Dansk): is (-en), havis (-en), is på søer

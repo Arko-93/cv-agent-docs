@@ -68,6 +68,7 @@ TypeScript, JavaScript, Python, Go, Java, C#, PHP, SQL, HTML, CSS, REST APIs, Gr
 
 - [Nuuk Bus](https://nuuk-bus.pages.dev/). Live bus map
 - [Oqaatsit](https://oqaatsit.sikumut.gl/). Kalaallisut dictionary
+- [Aallaavik](https://aallaavik.sikumut.gl/). Booking websites for tour operators
 - Ullorsiutit. Sign-in and user data
 
 [CV on the website](https://cv.sikumut.gl/cv)
