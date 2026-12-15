@@ -1,10 +1,10 @@
 # Ole Olsvig
 
-Full-stack developer and CTO · Greenland
+Full-stack engineer and CTO · Greenland
 
 At ILUAQUT I write software for Greenland’s public sector.
 
-I founded Sikumut in North Greenland and work with Sedna Explore to plan expeditions.
+I founded Sikumut in North Greenland and plan expeditions with Sedna Explore.
 
 ## Work history
 
@@ -12,47 +12,47 @@ I founded Sikumut in North Greenland and work with Sedna Explore to plan expedit
 
 Projekstab
 
-I worked on digital services and on how public offices organised their work.
+I worked on digital services and how public offices organised their work.
 
 ### [ILUAQUT](https://www.iluaqut.gl/), Chief Technology Officer (2020–Present)
 
-I lead product development for Greenlandic organisations. I design the interfaces and build the APIs behind them.
+I lead product development for Greenlandic organisations. I scope the work with their staff, design the interfaces and build the APIs behind them.
 
 ### [Sedna Explore](https://www.sedna-explore.com/en/home), Greenland Projects & Operations (2020–Present)
 
-I plan fieldwork with local and international partners. For the CASCADES research cruise, I met hunters and fishers in Uummannaq and Qaanaaq to discuss the ship’s route.
+I plan fieldwork with local and international partners. For the CASCADES research cruise, I met hunters and fishers in Uummannaq and Qaanaaq to talk through the ship’s route.
 
 ### [Sikumut](https://sikumut.gl/), Chief Executive Officer (2025–Present)
 
-I run Sikumut. We work with hunters and boat operators in North and East Greenland to organise fieldwork for researchers and film crews.
+I founded Sikumut. With hunters and boat operators in North and East Greenland, we organise fieldwork for researchers and film crews.
 
 ## Skills
 
-I build public websites and the tools editors use to update them.
+I take a problem from the people who have it to software in production.
+
+### Forward deployed
+
+Scoping with users and staff · Prototype to production · Arctic field operations
 
 ### Full-stack
 
-Application architecture · Server and API design · Interface design
+TypeScript and Effect, end to end · Edge apps on Cloudflare · Infrastructure as code
 
-### Data
+### AI and agents
 
-Relational data modelling · Content models for editors · Multilingual databases
+LLM application design · Agentic workflows · MCP servers and tools
+
+### Verification
+
+Formal specs with spock · Property-based testing · End-to-end tests in CI
 
 ### Public sector
 
-Services in several languages · Forms and approvals · Design for slow connections
+Services in several languages · Permissions and privacy · Design for slow connections
 
-### Delivery
+### Languages and tools
 
-Cloud and edge deployment · Continuous integration · End-to-end testing
-
-### Operations
-
-Project management · Expedition logistics · Work with local partners
-
-### Technologies
-
-TypeScript, JavaScript, Python, Go, Java, C#, PHP, SQL, HTML, CSS, REST APIs, GraphQL, HTTP/JSON APIs, Server-side application logic, Node.js, Bun, NestJS, FastAPI, Django, Schema validation, Auth and permissions, Effect, React, Next.js, Vue, Svelte, Angular, Astro, TanStack Router, TanStack Query, Tailwind CSS, PostgreSQL, MySQL, SQLite, MongoDB, Redis, Prisma, Cloudflare D1, Directus, Sanity, WordPress, Strapi, Structured content, Multilingual CMS, Editorial workflows, Cloudflare, Vercel, Hetzner, Docker, Edge deployment, CI/CD, GitHub Actions, Playwright, Vitest, Unit and integration testing, End-to-end testing, Type-safe checking, AI systems integration, Agentic workflows, LLM application design
+TypeScript, Python, Go, SQL, Effect, React, Next.js, Astro, TanStack Router and Query, Tailwind CSS, WebGL, FastAPI, PostgreSQL, SQLite, Cloudflare D1, Sanity, Directus, Cloudflare Workers, Alchemy, Bun, Node.js, Vercel, Docker, GitHub Actions, spock, Playwright, Vitest, fast-check, Claude Code, Codex, MCP
 
 ## Education
 

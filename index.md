@@ -1,6 +1,6 @@
 # Ole Olsvig
 
-Full-stack developer and CTO · Greenland
+Full-stack engineer and CTO · Greenland
 
 From North Greenland
 
@@ -22,9 +22,9 @@ I started Sikumut here in the north. For a research cruise with Sedna Explore, I
 
 ## Selected work
 
-- [Nuuk Bus](https://nuuk-bus.pages.dev/). I want to check the bus in Kalaallisut. It’s my first language. The map shows where the buses are on my route through Nuuk. It should load on a slow connection, too.
-- [Oqaatsit](https://oqaatsit.sikumut.gl/). Search for siku. The entries give the words for ice. Related entries follow.
-- [Aallaavik](https://aallaavik.sikumut.gl/). Open the example editor, rename a trip and publish it. The example website shows the new name.
+- [Nuuk Bus](https://nuuk-bus.pages.dev/). Where the buses are on my route through Nuuk, in Kalaallisut, my first language. Made for slow connections.
+- [Oqaatsit](https://oqaatsit.sikumut.gl/). Search siku for the words for ice, then follow the related entries.
+- [Aallaavik](https://aallaavik.sikumut.gl/). Rename a trip in the example editor and publish it. The website shows the new name.
 - Ullorsiutit. Sign-in and user data
 
 Oqaatsit · siku (English: ice, sea ice, ice on lakes; Français: glace, glace de mer, glace sur les lacs)
